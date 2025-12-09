@@ -28,3 +28,6 @@ site/
 
 # Gradio "share=True" utils.
 /.gradio
+
+
+data
